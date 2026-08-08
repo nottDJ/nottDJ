@@ -1,53 +1,89 @@
-# Divij
+# Divij K P
 
-**Software Developer — Machine Learning & Full-Stack Web**
+### CS Undergraduate · Machine Learning & Software Engineering
 
-I build applications that turn messy real-world data into something usable — prediction models, classification systems, and the interfaces that sit on top of them. Currently focused on applied ML and backend engineering.
+I build software that turns real-world data into working systems — taking a problem from raw data, through a model, to something you can actually run.
 
-🌐 [Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; 📫 your.email@example.com &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/YOUR-HANDLE)
+Currently focused on applied machine learning, computer vision, and backend engineering.
+
+📍 Chennai, India &nbsp;·&nbsp; 🌐 [Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) &nbsp;·&nbsp; 📫 your.email@example.com
 
 ---
 
-## Tech Stack
+## What I Work With
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+**Languages** — Python · JavaScript · Java · C++ · SQL
 
-**ML & Data**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+**ML & Data** — scikit-learn · Pandas · NumPy · OpenCV · Tesseract OCR · Jupyter
 
-**Web & Tools**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Web & Backend** — Flask · React · Next.js · Express · REST APIs
+
+**Tools** — Git · Linux · Blender · Vercel
 
 ---
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| **[AI-Driven Smart Sluice Management](https://github.com/nottDJ/AI-Driven-Smart-Sluice-Management-Fair-Tender-Prediction-with-AI)** | Water-gate management system with an ML model for fair tender price prediction. | Python, Jupyter, scikit-learn |
-| **[Fake News Detection System](https://github.com/nottDJ/Fake-News-Detection-System)** | NLP classifier that flags unreliable news articles from headline and body text. | Python, NLP, scikit-learn |
-| **[Auction Price Predictor](https://github.com/nottDJ/Auction-Price-Predictor)** | Regression model that estimates final auction prices from historical listing data. | Python, Pandas |
-| **[Student Portal](https://github.com/nottDJ/Student-Portal)** | Web portal for managing student records, courses, and academic information. | TypeScript, React |
+### ArchX3D — 2D Floor Plans to 3D Walkthroughs
+
+An automated pipeline that converts 2D DXF architectural drawings into 3D GLB models and rendered walkthrough videos. Combines geometric processing with generative AI for scene interpretation.
+
+`Python` · `Blender` · `Gemini API` · `Next.js`
+
+[View project →](https://github.com/nottDJ/ArchX3D)
+
+---
+
+### Fake News Detection System
+
+A multimodal fact-checking application. Accepts articles as **text, images, or audio** — extracting content via OCR and speech-to-text — then verifies claims against Wikipedia and live web sources using an LLM. Deployed as a Flask web app.
+
+`Python` · `Flask` · `OpenAI API` · `Tesseract OCR` · `OpenCV` · `SpeechRecognition`
+
+[View project →](https://github.com/nottDJ/Fake-News-Detection-System)
+
+---
+
+### AI-Driven Smart Sluice Management
+
+A Random Forest regression model that predicts fair tender prices for irrigation sluice-gate maintenance, aimed at making public-works tendering more transparent. Trained on real lake and sluice condition data.
+
+`Python` · `scikit-learn` · `Pandas`
+
+[View project →](https://github.com/nottDJ/AI-Driven-Smart-Sluice-Management-Fair-Tender-Prediction-with-AI)
+
+---
+
+### Programmable Digital Rupee
+
+A full-stack prototype exploring programmable CBDC transactions — conditional, rule-based digital currency transfers.
+
+`React` · `Express` · `Node.js`
+
+[View project →](https://github.com/nottDJ/Programmable-Digital-Rupee)
+
+---
+
+## Currently Learning
+
+- Model evaluation and validation beyond accuracy
+- Data structures & algorithms
+- Backend architecture and API design
+- SQL and relational database design
 
 ---
 
 ## GitHub Activity
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nottDJ&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nottDJ&layout=compact&hide_border=true&theme=github_dark" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nottDJ&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="Divij's GitHub statistics" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nottDJ&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
 </p>
 
 ---
 
-<sub>Open to internships, collaborations, and interesting problems — reach out anytime.</sub>
+## Let's Connect
+
+Open to internships and collaboration in machine learning, software engineering, and data-driven products.
+
+[Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) &nbsp;·&nbsp; your.email@example.com
