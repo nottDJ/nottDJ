@@ -6,7 +6,7 @@ I build software that turns real-world data into working systems — taking a pr
 
 Currently focused on applied machine learning, computer vision, and backend engineering.
 
-📍 Chennai, India &nbsp;·&nbsp; 🌐 [Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; 💼 [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) &nbsp;·&nbsp; 📫 your.email@example.com
+📍 Chennai, India &nbsp;·&nbsp; 🌐 [Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/divij-profile/) &nbsp;·&nbsp; 📫 divij.contact@gmail.com
 
 ---
 
@@ -86,4 +86,4 @@ A full-stack prototype exploring programmable CBDC transactions — conditional,
 
 Open to internships and collaboration in machine learning, software engineering, and data-driven products.
 
-[Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/YOUR-HANDLE) &nbsp;·&nbsp; your.email@example.com
+[Portfolio](https://nottdj.github.io/my-portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/divij-profile/) &nbsp;·&nbsp; divij.contact@gmail.com
