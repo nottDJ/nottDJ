@@ -34,13 +34,13 @@ An automated pipeline that converts 2D DXF architectural drawings into 3D GLB mo
 
 ---
 
-### AI Agentic Interviewer System
+### Face Recognition Attendance System
 
-An autonomous technical interviewer that conducts adaptive interviews, scores responses against a rubric, and generates structured reports. Runs on self-hosted models by default, so candidate data stays in the deployment environment; LLM and embedding providers are swappable through configuration.
+A desktop attendance system that identifies students from a live camera feed and logs each one as present exactly once per lecture hour. Includes webcam enrolment for adding new students and writes a dated attendance record to CSV.
 
-`Python` · `FastAPI` · `MongoDB` · `Redis` · `Ollama` · `sentence-transformers`
+`Python` · `face_recognition` · `OpenCV` · `Tkinter`
 
-[View project →](https://github.com/nottDJ/HackGeniX)
+[View project →](https://github.com/nottDJ/Face-Recognition)
 
 ---
 
@@ -64,15 +64,9 @@ A Streamlit tool that classifies irrigation-lake condition and estimates mainten
 
 ---
 
----
-
 ## Other Notable Projects
 
 - **[Programmable Digital Rupee](https://github.com/nottDJ/Programmable-Digital-Rupee)** — Full-stack prototype for conditional, rule-based CBDC transfers. `React` · `Express`
-- **[Face Recognition Attendance](https://github.com/nottDJ/Face-Recognition)** — Attendance logging from a live camera feed using face recognition. `Python` · `OpenCV`
-- **[India's Civic Pulse](https://github.com/nottDJ/indias-civic-pulse)** — Civic issue reporting and tracking application. `React` · `TypeScript` · `Supabase`
-- **[Jan Seva AI](https://github.com/nottDJ/jan-seva-ai)** — Assistant for navigating public services and government schemes. `React` · `TypeScript` · `Supabase`
-- **[College Info Blackboard](https://github.com/nottDJ/college-info-blackboard)** — Campus information and announcements portal. `React` · `TypeScript`
 
 ---
 
@@ -82,15 +76,6 @@ A Streamlit tool that classifies irrigation-lake condition and estimates mainten
 - Data structures & algorithms
 - Backend architecture and API design
 - SQL and relational database design
-
----
-
-## GitHub Activity
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nottDJ&show_icons=true&hide_border=true&theme=github_dark&hide_title=true" alt="Divij's GitHub statistics" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nottDJ&layout=compact&hide_border=true&theme=github_dark" alt="Most used languages" />
-</p>
 
 ---
 
