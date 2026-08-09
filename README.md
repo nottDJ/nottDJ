@@ -34,6 +34,16 @@ An automated pipeline that converts 2D DXF architectural drawings into 3D GLB mo
 
 ---
 
+### AI Agentic Interviewer System
+
+An autonomous technical interviewer that conducts adaptive interviews, scores responses against a rubric, and generates structured reports. Runs on self-hosted models by default, so candidate data stays in the deployment environment; LLM and embedding providers are swappable through configuration.
+
+`Python` · `FastAPI` · `MongoDB` · `Redis` · `Ollama` · `sentence-transformers`
+
+[View project →](https://github.com/nottDJ/HackGeniX)
+
+---
+
 ### Fake News Detection System
 
 A multimodal fact-checking application. Accepts articles as **text, images, or audio** — extracting content via OCR and speech-to-text — then verifies claims against Wikipedia and live web sources using an LLM. Deployed as a Flask web app.
@@ -46,21 +56,23 @@ A multimodal fact-checking application. Accepts articles as **text, images, or a
 
 ### AI-Driven Smart Sluice Management
 
-A Random Forest regression model that predicts fair tender prices for irrigation sluice-gate maintenance, aimed at making public-works tendering more transparent. Trained on real lake and sluice condition data.
+A Streamlit tool that classifies irrigation-lake condition and estimates maintenance cost with a Random Forest regressor, giving tendering bodies an independent baseline to judge bids against. Currently a prototype trained on procedurally generated data — the README documents that limitation rather than glossing it.
 
-`Python` · `scikit-learn` · `Pandas`
+`Python` · `scikit-learn` · `Pandas` · `Streamlit`
 
 [View project →](https://github.com/nottDJ/AI-Driven-Smart-Sluice-Management-Fair-Tender-Prediction-with-AI)
 
 ---
 
-### Programmable Digital Rupee
+---
 
-A full-stack prototype exploring programmable CBDC transactions — conditional, rule-based digital currency transfers.
+## Other Notable Projects
 
-`React` · `Express` · `Node.js`
-
-[View project →](https://github.com/nottDJ/Programmable-Digital-Rupee)
+- **[Programmable Digital Rupee](https://github.com/nottDJ/Programmable-Digital-Rupee)** — Full-stack prototype for conditional, rule-based CBDC transfers. `React` · `Express`
+- **[Face Recognition Attendance](https://github.com/nottDJ/Face-Recognition)** — Attendance logging from a live camera feed using face recognition. `Python` · `OpenCV`
+- **[India's Civic Pulse](https://github.com/nottDJ/indias-civic-pulse)** — Civic issue reporting and tracking application. `React` · `TypeScript` · `Supabase`
+- **[Jan Seva AI](https://github.com/nottDJ/jan-seva-ai)** — Assistant for navigating public services and government schemes. `React` · `TypeScript` · `Supabase`
+- **[College Info Blackboard](https://github.com/nottDJ/college-info-blackboard)** — Campus information and announcements portal. `React` · `TypeScript`
 
 ---
 
