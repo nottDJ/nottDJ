@@ -60,7 +60,7 @@ A Streamlit tool that classifies irrigation-lake condition and estimates mainten
 
 `Python` · `scikit-learn` · `Pandas` · `Streamlit`
 
-[View project →](https://github.com/nottDJ/AI-Driven-Smart-Sluice-Management-Fair-Tender-Prediction-with-AI)
+[View project →](https://github.com/nottDJ/smart-sluice-ai)
 
 ---
 
